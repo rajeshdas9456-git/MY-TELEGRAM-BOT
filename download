@@ -1,0 +1,8 @@
+.env
+store.db
+*.db
+__pycache__/
+*.pyc
+venv/
+.gemini/
+scratch/
